@@ -11,12 +11,15 @@
   <meta property="og:description" content="Helping buyers and sellers in Plainville, Wrentham, and surrounding towns. Call or text (508) 954-3851." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://missywagnerre.com" />
-  <meta property="og:image" content="https://missywagnerre.com/assets/HeaderImage.jpg" />
+  <meta property="og:image" content="https://missywagnerre.com/assets/web/share.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/web/mark.png" />
+  <link rel="preload" as="image" href="assets/web/missy.jpg" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -38,263 +41,111 @@
       "https://www.instagram.com/missy_wagner_re/",
       "https://www.facebook.com/MissyWagnerRE",
       "https://www.linkedin.com/in/missywagnerre/"
-    ],
+    ]
   }
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=33" />
+  <link rel="stylesheet" href="styles.css?v=40" />
 </head>
 
 <body>
-  <!-- SKIP LINK -->
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- HEADER -->
   <header class="header" id="top">
-    <div class="header-inner">
-      <a class="brand" href="#top" aria-label="Home">
-        <img class="brand-logo" src="assets/kw-logo.png" alt="Keller Williams Realty" width="34" height="34" />
-        <div class="brand-text">
-          <span class="brand-name">Missy Wagner</span>
-          <span class="brand-sub">Real Estate &bull; Plainville, MA</span>
-        </div>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Missy Wagner Real Estate, home">
+        <img src="assets/web/mark.png" alt="" width="38" height="42" />
+        <span><strong>Missy Wagner</strong><small>Real Estate, Plainville MA</small></span>
       </a>
-
-      <nav class="nav-desktop" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#listings">Listings</a>
-        <a href="#testimonials">Reviews</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-cta" href="tel:+15089543851">(508) 954-3851</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#listings">Listings</a><a href="#testimonials">Reviews</a><a href="#contact">Contact</a><button type="button" class="nav-rentals" data-rentals>Rentals</button>
+        <a class="btn btn-red" href="tel:+15089543851">(508) 954-3851</a>
       </nav>
-
-      <!-- Mobile hamburger -->
-      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
     </div>
-
-    <!-- Mobile menu -->
-    <nav class="nav-mobile" id="mobileMenu" aria-label="Mobile navigation" hidden>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#listings">Listings</a>
-      <a href="#testimonials">Reviews</a>
-      <a href="#contact">Contact</a>
-      <div class="nav-mobile-divider"></div>
-      <a href="tel:+15089543851" class="nav-mobile-phone">Call (508) 954-3851</a>
-      <div class="nav-mobile-socials">
-        <a href="https://www.instagram.com/missy_wagner_re/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.linkedin.com/in/missywagnerre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </div>
+    <nav class="menu" id="mobileMenu" aria-label="Mobile" hidden>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#listings">Listings</a><a href="#testimonials">Reviews</a><a href="#contact">Contact</a><button type="button" data-rentals>Rentals</button>
     </nav>
   </header>
 
   <main id="main">
-
-    <!-- HERO -->
     <section class="hero">
-      <div class="hero-bg" style="background-image:url('assets/HeaderImage.jpg');"></div>
-      <div class="hero-overlay"></div>
-
-      <div class="hero-content">
-        <div class="hero-badge">Keller Williams Realty</div>
-        <h1 class="hero-title">Clear communication.<br/>Strong local expertise.</h1>
-        <p class="hero-lead">Helping buyers and sellers in Plainville, Wrentham, and the surrounding towns find their way home.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+15089543851">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call (508) 954-3851
-          </a>
-          <a class="btn btn-secondary" href="sms:+15089543851">Text Me</a>
-          <a class="btn btn-secondary" href="mailto:missywagner@kw.com">Email</a>
+      <div class="hero-photo"><img src="assets/web/missy.jpg" alt="Missy Wagner" width="830" height="1250" fetchpriority="high" /></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1><span>Clear communication.</span> <span>Strong local expertise.</span></h1>
+          <p>Helping buyers and sellers in Plainville, Wrentham, and the surrounding towns find their way home.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="tel:+15089543851">Call (508) 954-3851</a>
+            <a class="btn btn-ghost" href="sms:+15089543851">Text me</a>
+            <a class="btn btn-ghost" href="mailto:missywagner@kw.com">Email</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
     <section id="about" class="section">
-      <div class="container">
-        <div class="about-layout">
-          <div class="about-image-wrap fade-in">
-            <img class="about-image" src="assets/HeadShot.jpg" alt="Missy Wagner, Real Estate Agent" loading="lazy" width="480" height="600" />
-          </div>
-          <div class="about-text fade-in">
-            <div class="section-label">About Missy</div>
-            <h2 class="section-title">Your neighbor in<br/>real estate.</h2>
-            <p>I've called the Plainville and Wrentham area home for years, and I know these communities inside and out. Whether you're buying your first home or selling the one where your kids grew up, I bring the same honesty and dedication to every client.</p>
-            <p>My approach is simple: clear communication, no surprises, and strong negotiation on your behalf. I believe you deserve an agent who answers the phone, explains every step, and fights for the best outcome.</p>
-            <div class="about-details">
-              <div class="about-detail">
-                <span class="about-detail-label">Brokerage</span>
-                <span class="about-detail-value">Keller Williams Realty</span>
-              </div>
-              <div class="about-detail">
-                <span class="about-detail-label">Office</span>
-                <span class="about-detail-value">25 Messenger St, Plainville</span>
-              </div>
-              <div class="about-detail">
-                <span class="about-detail-label">Areas Served</span>
-                <span class="about-detail-value">Plainville, Wrentham & beyond</span>
-              </div>
-            </div>
-            <div class="about-awards">
-              <div class="award-badge">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                <span>KW Gold Associate Medallion &middot; 2025</span>
-              </div>
-              <div class="award-badge">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                <span>KW Home Run Award &middot; Jan 2026</span>
-              </div>
-              <div class="award-badge">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span>30 Years in Real Estate</span>
-              </div>
-            </div>
+      <div class="wrap about">
+        <div class="about-side">
+          <h2>Your neighbor in real&nbsp;estate.</h2>
+          <figure><img src="assets/web/75-grant.jpg" alt="Three people smiling after a closing, one holding flowers" loading="lazy" width="960" height="640" /><figcaption>Closing day for 75 Grant Ave, Attleboro</figcaption></figure>
+        </div>
+        <div class="about-text">
+          <p>I’ve called the Plainville and Wrentham area home for years, and I know these communities inside and out. Whether you’re buying your first home or selling the one where your kids grew up, I bring the same honesty and dedication to every client.</p>
+          <p>My approach is simple: clear communication, no surprises, and strong negotiation on your behalf. I believe you deserve an agent who answers the phone, explains every step, and fights for the best outcome.</p>
+          <div class="about-actions"><a class="btn btn-red" href="#contact">Get in touch</a><div class="socials"><a href="https://www.instagram.com/missy_wagner_re/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a><a href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.linkedin.com/in/missywagnerre/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></div></div>
+        </div>
+        <dl class="facts">
+          <div><dt>Experience</dt><dd>30 years in real estate</dd></div>
+          <div><dt>Brokerage</dt><dd>Keller Williams Realty</dd></div>
+          <div><dt>Office</dt><dd>25 Messenger St, Plainville</dd></div>
+          <div><dt>Recognition</dt><dd>KW Gold Associate Medallion, 2025</dd><dd>KW Home Run Award, January 2026</dd></div>
+        </dl>
+      </div>
+    </section>
 
-            <div class="about-actions">
-              <a class="btn btn-primary" href="#contact">Get in Touch</a>
-              <div class="about-socials">
-                <a href="https://www.instagram.com/missy_wagner_re/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                </a>
-                <a href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/missywagnerre/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                </a>
-              </div>
-            </div>
-          </div>
+    <section id="services" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head"><h2>Services</h2><p>Support for buyers, sellers, and anyone planning the next move.</p></div>
+        <div class="services">
+          <article><img src="assets/web/living.jpg" alt="Bright living room with a patterned blue rug" loading="lazy" width="524" height="610" /><h3>Home buying</h3><p>Neighborhood guidance, offer strategy, inspections, and closing coordination. I’ll help you find the right home at the right price.</p></article>
+          <article><img src="assets/web/porch.jpg" alt="Shingled home with a front porch and garden in bloom" loading="lazy" width="540" height="610" /><h3>Home selling</h3><p>Pricing strategy, professional marketing, and clear milestones from list to close. I’ll position your home to attract the best buyers.</p></article>
+          <article><img src="assets/web/kitchen.jpg" alt="Kitchen with gray cabinets and brass handles" loading="lazy" width="510" height="610" /><h3>Market insights</h3><p>Comparative market analysis (CMA), prep recommendations, and timing guidance so you make the smartest move.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section id="services" class="section section-alt">
-      <div class="container">
-        <div class="section-header fade-in">
-          <div class="section-label">What I Do</div>
-          <h2 class="section-title">Services</h2>
-          <p class="section-desc">Support for buyers, sellers, and anyone planning the next move.</p>
-        </div>
-
-        <div class="services-grid">
-          <div class="service-card fade-in">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-            </div>
-            <h3>Home Buying</h3>
-            <p>Neighborhood guidance, offer strategy, inspections, and closing coordination. I'll help you find the right home at the right price.</p>
-          </div>
-          <div class="service-card fade-in">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            </div>
-            <h3>Home Selling</h3>
-            <p>Pricing strategy, professional marketing, and clear milestones from list-to-close. I'll position your home to attract the best buyers.</p>
-          </div>
-          <div class="service-card fade-in">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-            </div>
-            <h3>Market Insights</h3>
-            <p>Comparative market analysis (CMA), prep recommendations, and timing guidance so you make the smartest move.</p>
-          </div>
-        </div>
+    <section class="areas" aria-labelledby="areasTitle">
+      <div class="wrap">
+        <h2 id="areasTitle">Areas I serve</h2>
+        <ul><li>Plainville</li><li>Wrentham</li><li>North Attleboro</li><li>Attleboro</li><li>Cumberland</li></ul>
       </div>
     </section>
 
-    <!-- AREAS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header fade-in">
-          <div class="section-label">Local Knowledge</div>
-          <h2 class="section-title">Areas I Serve</h2>
-        </div>
-        <div class="areas-grid fade-in">
-          <div class="area-pill">Plainville</div>
-          <div class="area-pill">Wrentham</div>
-          <div class="area-pill">North Attleboro</div>
-          <div class="area-pill">Attleboro</div>
-          <div class="area-pill">Cumberland</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- LISTINGS -->
-    <section id="listings" class="section section-alt">
-      <div class="container">
-        <div class="listings-layout">
-          <div class="listings-main">
-            <div class="section-header fade-in">
-              <div class="section-label">On the Market</div>
-              <h2 class="section-title">Current Listings</h2>
-              <p class="section-desc">Click a listing to view full details on Zillow.</p>
-            </div>
-
-            <div class="listings-grid">
-              <a class="listing-card listing-featured fade-in"
-                 href="https://kw.com/property/155-Commonwealth-Ave-Attleboro-MA-02703/2163576462305118"
-                 target="_blank" rel="noopener noreferrer">
-                <div class="listing-img-wrap">
-                  <img class="listing-img" src="assets/155CommonwealthAve.jpg" alt="155 Commonwealth Ave, Attleboro" loading="lazy" />
-                  <span class="listing-status listing-pending">Pending</span>
-                </div>
-                <div class="listing-info">
-                  <span class="listing-address">155 Commonwealth Ave</span>
-                  <span class="listing-city">Attleboro, MA</span>
-                </div>
-              </a>
-            </div>
-
-            <div class="listings-grid listings-two">
-              <a class="listing-card fade-in"
-                 href="https://www.zillow.com/homedetails/5-Highland-Ave-Plainville-MA-02762/57493582_zpid/"
-                 target="_blank" rel="noopener noreferrer">
-                <div class="listing-img-wrap">
-                  <img class="listing-img" src="assets/5HighlandAve.jpg" alt="5 Highland Ave, Plainville" loading="lazy" />
-                  <span class="listing-status listing-active">Active</span>
-                </div>
-                <div class="listing-info">
-                  <span class="listing-address">5 Highland Ave</span>
-                  <span class="listing-city">Plainville, MA</span>
-                </div>
-              </a>
-              <a class="listing-card fade-in"
-                 href="https://www.facebook.com/share/p/14tctvQ4VRo/"
-                 target="_blank" rel="noopener noreferrer">
-                <div class="listing-img-wrap">
-                  <img class="listing-img" src="assets/210SouthSt.jpg" alt="210 South St, Plainville" loading="lazy" />
-                  <span class="listing-status listing-active">Active</span>
-                </div>
-                <div class="listing-info">
-                  <span class="listing-address">210 South St</span>
-                  <span class="listing-city">Plainville, MA</span>
-                </div>
-              </a>
-            </div>
-
+    <section id="listings" class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Current listings</h2><p>Select a home to see the full listing.</p></div>
+        <div class="listings">
+          <div class="homes homes-current">
+          <a class="home home-lead" href="https://www.zillow.com/homedetails/5-Highland-Ave-Plainville-MA-02762/57493582_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/5-highland.jpg" alt="5 Highland Ave, Plainville, MA" loading="lazy" width="960" height="640" /><span class="tag tag-active">Active</span></span>
+            <span class="home-text"><strong>5 Highland Ave</strong><span>Plainville, MA</span><span>Three-family home in the heart of town</span></span>
+          </a>
+          <a class="home" href="https://www.facebook.com/share/p/14tctvQ4VRo/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/210-south.jpg" alt="210 South St, Plainville, MA" loading="lazy" width="960" height="640" /><span class="tag tag-active">Active</span></span>
+            <span class="home-text"><strong>210 South St</strong><span>Plainville, MA</span><span>Seven residential units and one commercial space</span></span>
+          </a>
+          <a class="home" href="https://kw.com/property/155-Commonwealth-Ave-Attleboro-MA-02703/2163576462305118" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/155-commonwealth.jpg" alt="155 Commonwealth Ave, Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-pending">Pending</span></span>
+            <span class="home-text"><strong>155 Commonwealth Ave</strong><span>Attleboro, MA</span></span>
+          </a>
           </div>
-
-          <!-- Sidebar -->
-          <aside class="listings-sidebar" aria-label="Recent Facebook posts">
-            <div class="sidebar-card fade-in">
-              <div class="sidebar-header">
-                <span class="sidebar-title">Recent Posts</span>
-                <span class="sidebar-sub">From Facebook</span>
-              </div>
-              <div class="sidebar-embed">
-                <iframe
+          <aside class="feed" aria-label="Recent Facebook posts">
+            <h3>Recent posts</h3>
+            <iframe loading="lazy"
                   title="Missy Wagner Real Estate Facebook timeline"
-                  src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FMissyWagnerRE&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=false"
-                  width="340"
+                  src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FMissyWagnerRE&tabs=timeline&width=320&height=500&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=false"
+                  width="320"
                   height="500"
                   style="border:none;overflow:hidden"
                   scrolling="no"
@@ -302,334 +153,155 @@
                   allowfullscreen="true"
                   allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
                 </iframe>
-              </div>
-              <div class="sidebar-footer">
-                <a class="btn btn-outline-dark btn-full" href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer">
-                  Follow on Facebook
-                </a>
-              </div>
-            </div>
+            <a class="btn btn-line" href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer">Follow on Facebook</a>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- RECENT CLOSINGS -->
-    <section id="closings" class="section">
-      <div class="container">
-        <div class="section-header fade-in">
-          <div class="section-label">Results</div>
-          <h2 class="section-title">Recent Closings</h2>
-          <p class="section-desc">A few recent transactions I've helped bring to the finish line.</p>
+    <section id="closings" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head"><h2>Recent closings</h2><p>A few recent transactions I’ve helped bring to the finish line.</p></div>
+        <div class="homes homes-closed" id="closedHomes">
+          <a class="home" href="https://kw.com/property/730-Lindsey-St-Attleboro-MA-02703/2149796690410944" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/730-lindsey.jpg" alt="730 Lindsey St, Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>730 Lindsey St</strong><span>Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://kw.com/property/530-Chestnut-Hill-Road-Millville-MA-01529/2139238846638812" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/530-chestnut-hill.jpg" alt="530 Chestnut Hill Rd, Millville, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>530 Chestnut Hill Rd</strong><span>Millville, MA</span></span>
+          </a>
+          <a class="home" href="https://kw.com/property/34-North-Shore-Blvd-Ext-Sandwich-MA-02537/2149489510635310" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/34-north-shore.jpg" alt="34 North Shore Blvd Ext, Sandwich, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>34 North Shore Blvd Ext</strong><span>Sandwich, MA</span></span>
+          </a>
+          <a class="home" href="https://kw.com/property/21-Uncatena-Road-Mashpee-MA-02649/2111069195302058" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/21-uncatena.jpg" alt="21 Uncatena Rd, Mashpee, MA" loading="lazy" width="960" height="640" /><span class="tag tag-buyer">Buyer's Agent</span></span>
+            <span class="home-text"><strong>21 Uncatena Rd</strong><span>Mashpee, MA</span></span>
+          </a>
+          <a class="home" href="https://kw.com/property/25-Old-Wood-Road-North-Attleboro-MA-02760/2115515619522818" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/25-old-wood.jpg" alt="25 Old Wood Rd, North Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>25 Old Wood Rd</strong><span>North Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homedetails/50-Highland-Ave-137-Taunton-MA-02780/461686696_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/50-highland.jpg" alt="50 Highland Ave #137, Taunton, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>50 Highland Ave #137</strong><span>Taunton, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homedetails/34-Hitchcock-Ln-Attleboro-MA-02703/55961217_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/34-hitchcock.jpg" alt="34 Hitchcock Ln, Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>34 Hitchcock Ln</strong><span>Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homes/6-Dailey-St-Attleboro-MA-02703_rb/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/6-dailey.jpg" alt="6 Dailey St, Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>6 Dailey St</strong><span>Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homes/67-Burden-St-North-Attleboro-MA-02760_rb/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/67-burden.jpg" alt="67 Burden St, North Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-buyer">Buyer's Agent</span></span>
+            <span class="home-text"><strong>67 Burden St</strong><span>North Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homes/75-Grant-Ave-Attleboro-MA-02703_rb/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/75-grant.jpg" alt="75 Grant Ave, Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-buyer">Buyer's Agent</span></span>
+            <span class="home-text"><strong>75 Grant Ave</strong><span>Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homedetails/10-Legion-Dr-Plainville-MA-02762/57493838_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/10-legion.jpg" alt="10 Legion Dr, Plainville, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>10 Legion Dr</strong><span>Plainville, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homedetails/29-Woodbine-St-APT-6-Pawtucket-RI-02860/65921912_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/29-woodbine.jpg" alt="29 Woodbine St APT 6, Pawtucket, RI" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>29 Woodbine St Apt 6</strong><span>Pawtucket, RI</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homedetails/88-Arnold-Rd-North-Attleboro-MA-02760/56852708_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/88-arnold.jpg" alt="88 Arnold Rd, North Attleboro, MA" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>88 Arnold Rd</strong><span>North Attleboro, MA</span></span>
+          </a>
+          <a class="home" href="https://www.zillow.com/homedetails/78-Saint-Joseph-St-APT-9-Woonsocket-RI-02895/65832683_zpid/" target="_blank" rel="noopener noreferrer">
+            <span class="home-photo"><img src="assets/web/78-st-joseph.jpg" alt="78 Saint Joseph St APT 9, Woonsocket, RI" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>78 Saint Joseph St Apt 9</strong><span>Woonsocket, RI</span></span>
+          </a>
+          <div class="home">
+            <span class="home-photo"><img src="assets/web/20-georgia-rae.jpg" alt="20 Georgia Rae Way, Attleboro" loading="lazy" width="960" height="640" /><span class="tag tag-sold">Sold</span></span>
+            <span class="home-text"><strong>20 Georgia Rae Way</strong><span>Attleboro, MA</span></span>
+          </div>
+          <div class="home">
+            <span class="home-photo"><img src="assets/web/102-lincoln.jpg" alt="102 Lincoln Ave, Riverside" loading="lazy" width="960" height="640" /><span class="tag tag-closed">Closed</span></span>
+            <span class="home-text"><strong>102 Lincoln Ave</strong><span>Riverside, RI</span></span>
+          </div>
+          <div class="home">
+            <span class="home-photo"><img src="assets/web/closing-table.jpg" alt="Clients around the table at a closing" loading="lazy" width="960" height="640" /><span class="tag tag-closed">Closed</span></span>
+            <span class="home-text"><strong>At the closing table</strong><span>Recent closing</span></span>
+          </div>
+          <div class="home">
+            <span class="home-photo"><img src="assets/web/clients-new-home.jpg" alt="Two clients on the front steps of their new home" loading="lazy" width="960" height="640" /><span class="tag tag-closed">Closed</span></span>
+            <span class="home-text"><strong>On the front steps</strong><span>Recent closing</span></span>
+          </div>
         </div>
+        <button type="button" class="btn btn-line show-all" id="showAll" aria-controls="closedHomes" hidden>Show all 18 closings</button>
+      </div>
+    </section>
 
-        <div class="closings-grid">
-          <a class="listing-card fade-in"
-             href="https://kw.com/property/730-Lindsey-St-Attleboro-MA-02703/2149796690410944"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/730LindseySt.jpg" alt="730 Lindsey St, Attleboro" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">730 Lindsey St</span>
-              <span class="listing-city">Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://kw.com/property/530-Chestnut-Hill-Road-Millville-MA-01529/2139238846638812"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/530ChestnutHillRdSold.jpg" alt="530 Chestnut Hill Rd, Millville" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">530 Chestnut Hill Rd</span>
-              <span class="listing-city">Millville, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://kw.com/property/34-North-Shore-Blvd-Ext-Sandwich-MA-02537/2149489510635310"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/34NorthShoreBlvdExt.jpg" alt="34 North Shore Blvd Ext, Sandwich" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">34 North Shore Blvd Ext</span>
-              <span class="listing-city">Sandwich, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://kw.com/property/21-Uncatena-Road-Mashpee-MA-02649/2111069195302058"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/21UncatenaRd.jpg" alt="21 Uncatena Rd, Mashpee" loading="lazy" />
-              <span class="listing-status listing-buyer">Buyers Agent</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">21 Uncatena Rd</span>
-              <span class="listing-city">Mashpee, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://kw.com/property/25-Old-Wood-Road-North-Attleboro-MA-02760/2115515619522818"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/25OldWoodRd.jpg" alt="25 Old Wood Rd, North Attleboro" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">25 Old Wood Rd</span>
-              <span class="listing-city">North Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homedetails/50-Highland-Ave-137-Taunton-MA-02780/461686696_zpid/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/50HighlandAve137.jpg" alt="50 Highland Ave #137, Taunton" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">50 Highland Ave #137</span>
-              <span class="listing-city">Taunton, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homedetails/34-Hitchcock-Ln-Attleboro-MA-02703/55961217_zpid/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/34HitchcockLnSold.jpg" alt="34 Hitchcock Ln, Attleboro" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">34 Hitchcock Ln</span>
-              <span class="listing-city">Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homes/6-Dailey-St-Attleboro-MA-02703_rb/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/6DaileySt.jpg" alt="6 Dailey St, Attleboro" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">6 Dailey St</span>
-              <span class="listing-city">Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homes/67-Burden-St-North-Attleboro-MA-02760_rb/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img listing-img-faces" src="assets/67BurdenSt.jpg" alt="67 Burden St, North Attleboro" loading="lazy" />
-              <span class="listing-status listing-buyer">Buyers Agent</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">67 Burden St</span>
-              <span class="listing-city">North Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homes/75-Grant-Ave-Attleboro-MA-02703_rb/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img listing-img-faces" src="assets/75GrantAve.jpg" alt="75 Grant Ave, Attleboro" loading="lazy" />
-              <span class="listing-status listing-buyer">Buyers Agent</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">75 Grant Ave</span>
-              <span class="listing-city">Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homedetails/10-Legion-Dr-Plainville-MA-02762/57493838_zpid/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/10LegionDr.jpg" alt="10 Legion Dr, Plainville" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">10 Legion Dr</span>
-              <span class="listing-city">Plainville, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homedetails/29-Woodbine-St-APT-6-Pawtucket-RI-02860/65921912_zpid/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/29Woodbine6Pawtucket.jpg" alt="29 Woodbine St APT 6, Pawtucket" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">29 Woodbine St APT 6</span>
-              <span class="listing-city">Pawtucket, RI</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homedetails/88-Arnold-Rd-North-Attleboro-MA-02760/56852708_zpid/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/88arnold1.jpg" alt="88 Arnold Rd, North Attleboro" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">88 Arnold Rd</span>
-              <span class="listing-city">North Attleboro, MA</span>
-            </div>
-          </a>
-          <a class="listing-card fade-in"
-             href="https://www.zillow.com/homedetails/78-Saint-Joseph-St-APT-9-Woonsocket-RI-02895/65832683_zpid/"
-             target="_blank" rel="noopener noreferrer">
-            <div class="listing-img-wrap">
-              <img class="listing-img" src="assets/78stjoe9.jpg" alt="78 Saint Joseph St Apt 9, Woonsocket" loading="lazy" />
-              <span class="listing-status listing-sold">Sold</span>
-            </div>
-            <div class="listing-info">
-              <span class="listing-address">78 Saint Joseph St APT 9</span>
-              <span class="listing-city">Woonsocket, RI</span>
-            </div>
-          </a>
-          <div class="closing-card fade-in">
-            <img class="closing-img" src="assets/20GeorgiaRae.jpg" alt="Recent Closing — 20 Georgia Rae" loading="lazy" />
-          </div>
-          <div class="closing-card fade-in">
-            <img class="closing-img" src="assets/102Lincoln.jpg" alt="Recent Closing — 102 Lincoln" loading="lazy" />
-          </div>
-          <div class="closing-card fade-in">
-            <img class="closing-img" src="assets/GregLiz1.jpg" alt="Recent Closing — Happy clients" loading="lazy" />
-          </div>
-          <div class="closing-card fade-in">
-            <img class="closing-img" src="assets/GregLiz2.jpg" alt="Recent Closing — Happy clients" loading="lazy" />
-          </div>
+    <section id="testimonials" class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Kind words</h2></div>
+        <div class="quotes">
+          <blockquote class="quote quote-lead"><p>“I cannot say enough great things about our Realtor Missy Wagner. From my first home to our (hopefully) last her professionalism has made even difficult transactions go smoothly. She knows this business inside &amp; out.”</p><footer>Shannon O’Heir Gauthier</footer></blockquote>
+          <blockquote class="quote"><p>“LOVED working with Missy to find our dream home! She made the process pain-free and fun.”</p><footer>Hannah Curren</footer></blockquote>
+          <blockquote class="quote quote-long"><p>“Missy is an exceptional realtor who made our home-buying experience incredibly positive. Her patience and kindness were evident from the start as she took the time to understand our style and preferences. Missy’s keen eye for detail and insightful suggestions were invaluable during house viewings. What sets Missy apart is her optimism and dedication, especially during the challenging process of buying a home. She kept us motivated and reassured throughout, making the journey enjoyable. When we found our perfect home, Missy’s negotiation skills came through, securing us a fantastic deal. We highly recommend Missy to anyone seeking a professional, dedicated, and genuinely caring realtor. Thank you, Missy!”</p><footer>John Mitchell</footer></blockquote>
         </div>
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section id="testimonials" class="section section-alt">
-      <div class="container">
-        <div class="section-header fade-in">
-          <div class="section-label">What Clients Say</div>
-          <h2 class="section-title">Kind Words</h2>
+    <section id="contact" class="section contact">
+      <div class="wrap contact-inner">
+        <div>
+          <h2>Let’s talk about your next move.</h2>
+          <p>Whether you’re buying, selling, or just have questions about the local market, I’d love to hear from you. Call, text, email, or fill out the form.</p>
+          <a class="contact-phone" href="tel:+15089543851">(508) 954-3851</a>
+          <p class="contact-lines"><a href="mailto:missywagner@kw.com">missywagner@kw.com</a><br />25 Messenger St, Plainville, MA<br />Always available</p>
         </div>
-
-        <div class="testimonials-grid">
-          <blockquote class="testimonial fade-in">
-            <p>"Missy is an exceptional realtor who made our home-buying experience incredibly positive. Her patience and kindness were evident from the start as she took the time to understand our style and preferences. Missy's keen eye for detail and insightful suggestions were invaluable during house viewings. What sets Missy apart is her optimism and dedication, especially during the challenging process of buying a home. She kept us motivated and reassured throughout, making the journey enjoyable. When we found our perfect home, Missy's negotiation skills came through, securing us a fantastic deal. We highly recommend Missy to anyone seeking a professional, dedicated, and genuinely caring realtor. Thank you, Missy!"</p>
-            <footer>
-              <cite>— John Mitchell</cite>
-            </footer>
-          </blockquote>
-          <blockquote class="testimonial fade-in">
-            <p>"I cannot say enough great things about our Realtor Missy Wagner. From my first home to our (hopefully) last her professionalism has made even difficult transactions go smoothly. She knows this business inside &amp; out."</p>
-            <footer>
-              <cite>— Shannon O'Heir Gauthier</cite>
-            </footer>
-          </blockquote>
-          <blockquote class="testimonial fade-in">
-            <p>"LOVED working with Missy to find our dream home! She made the process pain-free and fun."</p>
-            <footer>
-              <cite>— Hannah Curren</cite>
-            </footer>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="contact-layout">
-          <div class="contact-info fade-in">
-            <div class="section-label">Reach Out</div>
-            <h2 class="section-title">Let's talk about<br/>your next move.</h2>
-            <p>Whether you're buying, selling, or just have questions about the local market, I'd love to hear from you. Call, text, email, or fill out the form.</p>
-
-            <div class="contact-details">
-              <div class="contact-row">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <a href="tel:+15089543851">(508) 954-3851</a>
-              </div>
-              <div class="contact-row">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                <a href="mailto:missywagner@kw.com">missywagner@kw.com</a>
-              </div>
-              <div class="contact-row">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>25 Messenger St, Plainville, MA</span>
-              </div>
-              <div class="contact-row">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Always available</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-form-wrap fade-in">
-            <form id="contactForm" class="contact-form">
-              <div class="form-title">Send a Message</div>
+        <form id="contactForm" class="contact-form">
+              <h3 class="form-title">Send a message</h3>
               <label>
                 <span class="form-label">Name</span>
-                <input name="name" type="text" autocomplete="name" required placeholder="Your full name" />
+                <input name="name" type="text" autocomplete="name" required />
               </label>
               <label>
                 <span class="form-label">Phone</span>
-                <input name="phone" type="tel" autocomplete="tel" required placeholder="(555) 123-4567" />
+                <input name="phone" type="tel" autocomplete="tel" required />
               </label>
               <label>
                 <span class="form-label">Email</span>
-                <input name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
+                <input name="email" type="email" autocomplete="email" required />
               </label>
               <label>
                 <span class="form-label">Message</span>
-                <textarea name="message" rows="4" required placeholder="Tell me about your timeline and preferred area..."></textarea>
+                <textarea name="message" rows="4" required placeholder="Tell me about your timeline and preferred area"></textarea>
               </label>
-              <button class="btn btn-primary btn-full" type="submit">Send Message</button>
+              <button class="btn btn-primary btn-full" type="submit">Send message</button>
               <p class="form-note">This opens your email app with the message pre-filled.</p>
             </form>
-          </div>
-        </div>
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <img class="footer-logo" src="assets/kw-logo.png" alt="Keller Williams Realty" width="28" height="28" />
-          <span class="footer-brand-name">Missy Wagner Real Estate</span>
-        </div>
-        <div class="footer-links">
-          <a href="https://www.instagram.com/missy_wagner_re/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a href="https://www.linkedin.com/in/missywagnerre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://missywagner.com" target="_blank" rel="noopener noreferrer">MissyWagner.com</a>
-          <button type="button" id="rentalsOpen">Rentals</button>
-        </div>
+    <div class="wrap footer-inner">
+      <img src="assets/web/logo-full.png" alt="Missy Wagner Real Estate" width="150" loading="lazy" />
+      <img src="assets/kw-logo.png" alt="Keller Williams Realty" width="110" height="52" loading="lazy" />
+      <div class="footer-links">
+        <a href="https://www.instagram.com/missy_wagner_re/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.linkedin.com/in/missywagnerre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button type="button" data-rentals>Rentals</button>
       </div>
-      <div class="footer-bottom">
-        <span>&copy; <span id="year"></span> Missy Wagner Real Estate. All rights reserved.</span>
-
-      </div>
+    </div>
+    <div class="wrap footer-base">
+      <span>&copy; <span id="year">2026</span> Missy Wagner Real Estate. All rights reserved.</span>
+      <span class="credit"><img src="assets/web/palmweb.png" alt="" width="18" height="18" />Website by <a href="https://palmweb.net" target="_blank" rel="noopener noreferrer">PalmWeb</a> <a href="mailto:mason@palmweb.net">mason@palmweb.net</a></span>
     </div>
   </footer>
 
-  <!-- PalmWeb credit -->
-  <div class="palmweb-strip" aria-label="Website credit">
-    <div class="palmweb-inner">
-      <img class="palmweb-logo" src="assets/logo.png" alt="PalmWeb" width="20" height="20" />
-      <span>Website by</span>
-      <a href="https://palmweb.net" target="_blank" rel="noopener noreferrer">PalmWeb</a>
-      <span class="dot">&bull;</span>
-      <a href="mailto:mason@palmweb.net">mason@palmweb.net</a>
-    </div>
-  </div>
+  <div class="callbar"><a href="tel:+15089543851">Call Missy</a><a href="sms:+15089543851">Text</a></div>
 
   <!-- Rentals sample: password prompt only, not real security -->
   <dialog class="rentals-gate" id="rentalsGate" aria-labelledby="rentalsTitle">
@@ -645,6 +317,6 @@
     </form>
   </dialog>
 
-  <script src="script.js?v=31" defer></script>
+  <script src="script.js?v=40" defer></script>
 </body>
 </html>

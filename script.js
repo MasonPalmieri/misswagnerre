@@ -13,7 +13,7 @@ if (hamburger && mobileMenu) {
   });
 
   // Close menu on link click
-  mobileMenu.querySelectorAll("a").forEach((link) => {
+  mobileMenu.querySelectorAll("a, button").forEach((link) => {
     link.addEventListener("click", () => {
       hamburger.setAttribute("aria-expanded", "false");
       mobileMenu.hidden = true;
@@ -21,19 +21,20 @@ if (hamburger && mobileMenu) {
   });
 }
 
-// Scroll-aware header shadow
-const header = document.querySelector(".header");
-let lastScroll = 0;
-
-window.addEventListener("scroll", () => {
-  const y = window.scrollY;
-  if (y > 10) {
-    header.style.boxShadow = "0 1px 8px rgba(0,0,0,0.06)";
-  } else {
-    header.style.boxShadow = "none";
-  }
-  lastScroll = y;
-}, { passive: true });
+// Recent closings: show the first eight, reveal the rest on request
+const closed = document.getElementById("closedHomes");
+const showAll = document.getElementById("showAll");
+if (closed && showAll) {
+  closed.classList.add("is-short");
+  showAll.hidden = false;
+  showAll.addEventListener("click", () => {
+    const next = closed.children[8];
+    closed.classList.remove("is-short");
+    showAll.hidden = true;
+    next.setAttribute("tabindex", next.matches("a") ? "0" : "-1");
+    next.focus({ preventScroll: true });
+  });
+}
 
 // Contact form -> mailto
 const form = document.getElementById("contactForm");
@@ -56,25 +57,13 @@ if (form) {
   });
 }
 
-// Fallback for scroll-driven animations (browsers without support)
-if (!CSS.supports("animation-timeline: scroll()")) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = "1";
-          entry.target.style.transition = "opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1)";
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
-  );
-
-  document.querySelectorAll(".fade-in").forEach((el) => {
-    el.style.opacity = "0";
-    observer.observe(el);
-  });
+// Phone call bar: stay out of the way while the hero buttons are on screen
+const callbar = document.querySelector(".callbar");
+const heroActions = document.querySelector(".hero-actions");
+if (callbar && heroActions && "IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => {
+    callbar.classList.toggle("is-off", entry.isIntersecting);
+  }).observe(heroActions);
 }
 
 // Rentals sample: a simple prompt, not real security
@@ -82,12 +71,12 @@ const rentalsGate = document.getElementById("rentalsGate");
 if (rentalsGate) {
   const pass = document.getElementById("rentalsPass");
   const error = document.getElementById("rentalsError");
-  document.getElementById("rentalsOpen").addEventListener("click", () => {
+  document.querySelectorAll("[data-rentals]").forEach((button) => button.addEventListener("click", () => {
     pass.value = "";
     error.textContent = "";
     rentalsGate.showModal();
     pass.focus();
-  });
+  }));
   document.getElementById("rentalsClose").addEventListener("click", () => rentalsGate.close());
   document.getElementById("rentalsForm").addEventListener("submit", (e) => {
     e.preventDefault();
