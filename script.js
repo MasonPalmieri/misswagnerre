@@ -36,24 +36,51 @@ if (closed && showAll) {
   });
 }
 
-// Contact form -> mailto
+// Contact form -> FormSubmit (Mason's relay, copied to Missy). If it can't be
+// delivered, the visitor gets a pre-filled email link so no message is lost.
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/2c08c91cd492501b8392227b7d49ce26";
 const form = document.getElementById("contactForm");
 if (form) {
-  form.addEventListener("submit", (e) => {
+  const status = document.getElementById("formStatus");
+  const button = form.querySelector('button[type="submit"]');
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const data = new FormData(e.target);
-    const name = (data.get("name") || "").toString().trim();
-    const phone = (data.get("phone") || "").toString().trim();
-    const email = (data.get("email") || "").toString().trim();
-    const message = (data.get("message") || "").toString().trim();
-
-    const toEmail = "missywagner@kw.com";
-    const subject = encodeURIComponent("New message from MissyWagnerRE.com");
-    const body = encodeURIComponent(
-      `Name: ${name}\nPhone: ${phone}\nEmail: ${email}\n\nMessage:\n${message}\n`
-    );
-
-    window.location.href = `mailto:${toEmail}?subject=${subject}&body=${body}`;
+    if (button.disabled || form.elements._gotcha.value) return;
+    const get = (k) => form.elements[k].value.trim();
+    const lead = { name: get("name"), phone: get("phone"), email: get("email"), message: get("message") };
+    button.disabled = true;
+    button.textContent = "Sending";
+    status.className = "form-note";
+    status.textContent = "";
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          ...lead,
+          _subject: `New website message from ${lead.name}`,
+          _cc: "missywagner@kw.com",
+          _replyto: lead.email,
+          _template: "table",
+          _captcha: "false",
+        }),
+      });
+      const reply = await res.json();
+      if (!res.ok || String(reply.success) !== "true") throw new Error(reply.message || res.status);
+      form.reset();
+      status.classList.add("is-sent");
+      status.textContent = "Thank you. Your message was sent to Missy.";
+    } catch (err) {
+      const body = `Name: ${lead.name}\nPhone: ${lead.phone}\nEmail: ${lead.email}\n\n${lead.message}\n`;
+      const link = document.createElement("a");
+      link.href = `mailto:missywagner@kw.com?subject=${encodeURIComponent("Message from missywagnerre.com")}&body=${encodeURIComponent(body)}`;
+      link.textContent = "Email it to Missy instead";
+      status.classList.add("is-error");
+      status.replaceChildren("That didn't go through. ", link, ", or call (508) 954-3851.");
+    } finally {
+      button.disabled = false;
+      button.textContent = "Send message";
+    }
   });
 }
 

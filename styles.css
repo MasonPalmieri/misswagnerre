@@ -157,7 +157,10 @@ a.home:hover strong { text-decoration: underline; text-underline-offset: 4px; }
 ::placeholder { color: #74656a; opacity: 1; }
 .btn-primary { background: var(--red); color: #fff; }
 .btn-primary:hover { background: var(--red-dark); }
+.contact-form .form-trap { display: none; }
 .form-note { font-size: .88rem; color: var(--muted); }
+.form-note.is-sent { font-size: 1rem; font-weight: 600; color: #17693a; }
+.form-note.is-error { font-size: 1rem; color: var(--red); }
 
 /* Footer */
 .footer { padding-block: 44px 28px; }
