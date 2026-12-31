@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<title>Manager view | Rental sample</title>
+<link rel="stylesheet" href="../rental.css">
+</head>
+<body>
+<div class="strip"><p><b>Sample.</b> Not taking real bookings. Prices and guests are examples.</p>
+<nav aria-label="Sample views"><a href="../">Guest view</a><a href="./" aria-current="page">Manager view</a><a href="../../">Missy's site</a></nav></div>
+<main class="wrap manage">
+<header class="title"><div><h1 id="count"></h1><p>21 Uncatena Road</p></div></header>
+<nav class="jump" aria-label="On this page"><a href="#req">Requests</a><a href="#calendar">Calendar</a><a href="#bookings">Bookings</a><a href="#taxes">Taxes</a><a href="#prices">Prices</a></nav>
+<section id="req"><h2>Requests</h2><div class="cards" id="requests"></div></section>
+<section id="calendar"><h2>Calendar</h2>
+<ul class="legend"><li><i class="free"></i>Available</li><li><i class="pending"></i>Pending approval</li><li><i class="booked"></i>Booked</li><li><i class="blocked"></i>Blocked by you</li></ul>
+<div class="calnav"><button type="button" class="btn small" id="prev">Earlier</button><button type="button" class="btn small" id="next">Later</button><button type="button" class="btn small go" id="block" hidden></button><button type="button" class="link" id="clear" hidden>Clear</button></div>
+<p class="hint" id="info" role="status">Tap green days to block them for family or repairs.</p>
+<div class="cal" id="cal"></div><ul class="blocks" id="blocks"></ul></section>
+<section id="bookings"><h2>Upcoming bookings</h2><div class="cards" id="booked"></div></section>
+<section id="taxes"><h2>Taxes to set aside</h2><p class="sub">Collected from guests on approved stays, grouped by check-in month. Tax covers rent and cleaning, not the deposit.</p>
+<table class="tax"><thead><tr><th>Month</th><th>Rent and cleaning</th><th>State</th><th>Mashpee</th><th>Cape fund</th><th>Set aside</th></tr></thead><tbody id="taxRows"></tbody></table></section>
+<section id="prices"><h2>Prices</h2><p class="sub">Change a number and save. New requests use it right away.</p>
+<form id="rates"><table class="rate"><thead><tr><th>Month</th><th>Per night</th><th>Fewest nights</th></tr></thead><tbody id="rateRows"></tbody></table>
+<div class="extras"><label>Cleaning fee, $<input id="clean" type="number" min="0" required></label><label>Refundable deposit, $<input id="deposit" type="number" min="0" required></label><label>State tax, %<input id="t-state" type="number" min="0" max="30" step="0.01" required></label><label>Mashpee tax, %<input id="t-town" type="number" min="0" max="30" step="0.01" required></label><label>Cape water fund, %<input id="t-cape" type="number" min="0" max="30" step="0.01" required></label>
+<button class="btn go">Save prices</button></div></form></section>
+<p class="resetrow"><button type="button" class="link" id="reset">Start the sample over</button></p>
+</main>
+<div class="toast" id="toast" role="status" hidden><span id="toastMsg"></span><button type="button" id="undo">Undo</button></div>
+<script src="../core.js"></script><script src="manage.js"></script>
+</body></html>

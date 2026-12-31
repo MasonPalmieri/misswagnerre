@@ -1164,3 +1164,31 @@ input::placeholder, textarea::placeholder {
   .contact-form-wrap { padding: var(--space-6); }
   .listing-featured .listing-img { height: 240px; }
 }
+
+/* --- Rentals button and password prompt --- */
+.footer-links button {
+  font: inherit;
+  font-size: var(--text-sm);
+  color: rgba(255, 255, 255, 0.6);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.footer-links button:hover { color: #fff; }
+.rentals-gate {
+  margin: auto;
+  width: min(380px, calc(100vw - 32px));
+  border: 0;
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+}
+.rentals-gate::backdrop { background: rgba(0, 0, 0, 0.55); }
+.rentals-gate h2 { font-family: var(--font-display); font-weight: 400; margin-bottom: var(--space-4); }
+.rentals-gate label { display: block; font-weight: 600; margin-bottom: var(--space-2); }
+.rentals-gate input { width: 100%; font: inherit; font-size: 16px; padding: 12px; border: 1px solid #8a8a8a; border-radius: var(--radius-sm); }
+.rentals-gate p { min-height: 1.6em; margin: var(--space-2) 0; color: var(--kw-red); font-size: var(--text-sm); }
+.rentals-gate div { display: flex; gap: var(--space-3); }

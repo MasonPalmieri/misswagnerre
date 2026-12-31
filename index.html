@@ -42,7 +42,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=32" />
+  <link rel="stylesheet" href="styles.css?v=33" />
 </head>
 
 <body>
@@ -610,6 +610,7 @@
           <a href="https://www.facebook.com/MissyWagnerRE" target="_blank" rel="noopener noreferrer">Facebook</a>
           <a href="https://www.linkedin.com/in/missywagnerre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://missywagner.com" target="_blank" rel="noopener noreferrer">MissyWagner.com</a>
+          <button type="button" id="rentalsOpen">Rentals</button>
         </div>
       </div>
       <div class="footer-bottom">
@@ -630,6 +631,20 @@
     </div>
   </div>
 
-  <script src="script.js?v=30" defer></script>
+  <!-- Rentals sample: password prompt only, not real security -->
+  <dialog class="rentals-gate" id="rentalsGate" aria-labelledby="rentalsTitle">
+    <form id="rentalsForm">
+      <h2 id="rentalsTitle">Rentals</h2>
+      <label for="rentalsPass">Password</label>
+      <input id="rentalsPass" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required />
+      <p id="rentalsError" role="alert"></p>
+      <div>
+        <button type="submit" class="btn btn-primary">Open</button>
+        <button type="button" class="btn" id="rentalsClose">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js?v=31" defer></script>
 </body>
 </html>

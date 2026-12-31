@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<title>21 Uncatena Road, Mashpee | Rental sample</title>
+<link rel="stylesheet" href="rental.css">
+</head>
+<body>
+<div class="strip"><p><b>Sample.</b> Not taking real bookings. Prices and guests are examples.</p>
+<nav aria-label="Sample views"><a href="./" aria-current="page">Guest view</a><a href="manage/">Manager view</a><a href="../">Missy's site</a></nav></div>
+<main class="wrap">
+<header class="title"><div><h1>21 Uncatena Road</h1><p>Popponesset, Mashpee, Cape Cod</p></div><div class="cta"><span id="from"></span><a class="btn go" href="#dates">See open dates</a></div></header>
+<section class="gallery" aria-label="Photos">
+<button type="button" class="shot" data-shot="front" data-cap="Front of the house"><img src="photos/front.jpg" alt="Front of the house"></button>
+<button type="button" class="shot" data-shot="deck" data-cap="The deck, with room to eat outside"><img src="photos/deck-s.jpg" alt="The deck, with room to eat outside"></button>
+<button type="button" class="shot" data-shot="living" data-cap="Living room, shown with virtual furniture"><img src="photos/living-s.jpg" alt="Living room, shown with virtual furniture"></button>
+<button type="button" class="shot" data-shot="aerial" data-cap="The neighborhood from above, with Dean Pond and the beach"><img src="photos/aerial-s.jpg" alt="The neighborhood from above, with Dean Pond and the beach"></button>
+<button type="button" class="shot" data-shot="beach" data-cap="The shoreline near Popponesset"><img src="photos/beach-s.jpg" alt="The shoreline near Popponesset"></button>
+<button type="button" class="shot" data-shot="deck-view" data-cap="Looking out from the deck toward the pond" hidden></button>
+<button type="button" class="shot" data-shot="kitchen" data-cap="Kitchen" hidden></button>
+<button type="button" class="shot" data-shot="bedroom-1" data-cap="Bedroom, shown with virtual furniture" hidden></button>
+<button type="button" class="shot" data-shot="bedroom-2" data-cap="Bedroom, shown with virtual furniture" hidden></button>
+<button type="button" class="shot" data-shot="bedroom-3" data-cap="Bedroom, shown with virtual furniture" hidden></button>
+<button type="button" class="shot" data-shot="bath" data-cap="Bathroom" hidden></button>
+<button type="button" class="shot" data-shot="back" data-cap="Back yard and deck" hidden></button>
+<button type="button" class="shot" data-shot="evening" data-cap="The house in the evening" hidden></button>
+<button type="button" class="btn all" id="allPhotos">All 13 photos</button>
+</section>
+<section class="about">
+<ul class="facts"><li><b>3</b> bedrooms</li><li><b>1</b> bathroom</li><li><b>6</b> guests at most</li><li><b>960</b> sq ft, one floor</li></ul>
+<div><p class="lead">A one-story house with a big deck looking out toward Dean Pond, a quick stroll from Popponesset Beach and moments from Popponesset Marketplace.</p>
+<ul class="has"><li>Large deck with water views</li><li>Enclosed outdoor shower</li><li>Deeded beach access</li><li>Neighborhood playground</li><li>Off-street parking</li><li>Gas heat</li></ul></div>
+</section>
+<section id="mine" class="mine" tabindex="-1" aria-live="polite" hidden></section>
+<section id="dates" class="dates">
+<div class="calside"><h2>Pick your dates</h2>
+<ul class="legend"><li><i class="free"></i>Available</li><li><i class="pending"></i>Pending approval</li><li><i class="booked"></i>Booked</li></ul>
+<div class="calnav"><button type="button" class="btn small" id="prev">Earlier</button><button type="button" class="btn small" id="next">Later</button><button type="button" class="link" id="clear" hidden>Clear dates</button></div>
+<p class="hint" id="hint" role="status">Pick your check-in day.</p>
+<div class="cal" id="cal"></div></div>
+<aside class="panel" aria-label="Your stay"><h2>Your stay</h2>
+<div id="summary"></div>
+<form id="form" hidden>
+<label>Name<input id="name" required autocomplete="off" maxlength="80"></label>
+<label>Email<input id="email" type="email" required autocomplete="off" maxlength="120"></label>
+<label>Phone<input id="phone" type="tel" required autocomplete="off" maxlength="30"></label>
+<label>Guests, children included<select id="guests" required><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+<label>Anything we should know? <span>Optional</span><textarea id="note" rows="2" maxlength="400"></textarea></label>
+<button class="btn go wide">Request these dates</button>
+<p class="fine">This sample saves to this browser only and sends nothing. <button type="button" class="link" id="sample">Fill in a sample guest</button></p>
+</form></aside>
+</section>
+<section class="steps"><h2>How booking works</h2><ol><li><b>Request</b>Pick your dates and send a request. The nights turn yellow and are held for you.</li><li><b>Approval</b>The manager reads it and says yes or no.</li><li><b>Booked</b>Once approved, the nights turn red and the stay is yours.</li></ol></section>
+</main>
+<footer class="foot">Listing photos and facts are from the 2026 sale listing. Occupancy taxes apply to stays of 31 nights or less.</footer>
+<dialog id="box" class="box" aria-label="Photos"><img id="boxImg" alt=""><p><span id="boxCap"></span><span id="boxNum"></span></p><div><button type="button" class="btn small" id="boxPrev">Previous</button><button type="button" class="btn small" id="boxNext">Next</button><button type="button" class="btn small" id="boxClose">Close</button></div></dialog>
+<script src="core.js"></script><script src="guest.js"></script>
+</body></html>

@@ -76,3 +76,26 @@ if (!CSS.supports("animation-timeline: scroll()")) {
     observer.observe(el);
   });
 }
+
+// Rentals sample: a simple prompt, not real security
+const rentalsGate = document.getElementById("rentalsGate");
+if (rentalsGate) {
+  const pass = document.getElementById("rentalsPass");
+  const error = document.getElementById("rentalsError");
+  document.getElementById("rentalsOpen").addEventListener("click", () => {
+    pass.value = "";
+    error.textContent = "";
+    rentalsGate.showModal();
+    pass.focus();
+  });
+  document.getElementById("rentalsClose").addEventListener("click", () => rentalsGate.close());
+  document.getElementById("rentalsForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (pass.value.trim() === "capecod") {
+      window.location.href = "rentals/";
+    } else {
+      error.textContent = "That password did not match. Try again.";
+      pass.select();
+    }
+  });
+}
